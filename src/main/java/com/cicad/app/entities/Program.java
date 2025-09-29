@@ -1,5 +1,6 @@
 package com.cicad.app.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 import java.io.Serial;
@@ -22,6 +23,7 @@ public class Program implements Serializable {
 	private String name;
 
 	@OneToMany(mappedBy = "program")
+    @JsonIgnore
 	private Set<Student> students;
 
 	public Integer getId() {

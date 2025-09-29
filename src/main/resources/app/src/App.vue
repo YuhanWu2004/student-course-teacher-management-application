@@ -1,32 +1,23 @@
 <template>
-  <div>
-    <div>Hello World</div>
-    <button
-        type="button"
-        @click="createStudent"
-    >Create New Student
-    </button>
+  <div id="app">
+    <header>
+      <nav>
+        <!-- Router navigation links -->
+        <router-link to="/">Student Page</router-link> |
+        <router-link to="/course">Course Page</router-link> |
+        <router-link to="/enrollment">Enrollment Page</router-link>
+
+      </nav>
+    </header>
+
+    <!-- Main content: this is where your page gets injected -->
+    <main>
+      <router-view />
+    </main>
   </div>
 </template>
 <script>
 export default {
   name: "App",
-  methods: {
-    createStudent() {
-      let response = fetch("/api/student", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          // 'Content-Type': 'application/x-www-form-urlencoded',
-        },
-        body: JSON.stringify({
-          firstName: "Joyce",
-          lastName: "Ye",
-          dob: null
-        }), // body data type must match "Content-Type" header
-      });
-      return response.json();
-    }
-  }
-}
+};
 </script>

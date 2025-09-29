@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.io.Serial;
 import java.io.Serializable;
 import java.time.LocalDate;
+import java.util.Set;
 
 @Entity
 @Table(name = "STUDENTS")
@@ -33,6 +34,9 @@ public class Student implements Serializable {
 	@ManyToOne
 	@JoinColumn(name = "PROGRAM_ID")
 	private Program program;
+
+    @OneToMany(mappedBy = "student")
+    private Set<StudentCourse> studentcourses;
 
 	public Integer getId() {
 		return id;

@@ -1,5 +1,5 @@
 # Student-Course-Teacher-Management-Application
-A student-course-teacher management full-stack application designed using Spring boot and Vue.js.
+A student-course-teacher management full-stack application designed using Spring boot and Vue.js.\\
 The system provides CRUD operations, relational data handling, and a responsive UI for managing academic data.
 
 #Student Page:

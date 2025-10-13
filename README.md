@@ -13,4 +13,4 @@ The system provides CRUD operations, relational data handling, and a responsive 
 - Show all the students enrolled in a course
 
 #Enrollment Page:
-- enroll and unenroll a student to a course
+- Enroll and unenroll a student to a course
